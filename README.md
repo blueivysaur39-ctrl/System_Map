@@ -118,13 +118,15 @@ is enough).
 | deadeye | Armament_Grid | | sylia | Armament_Grid |
 | priss | Armament_Grid | | nene | Armament_Grid |
 | noble-six | Armament_Grid | | emile | Armament_Grid |
-| jun | Armament_Grid | | | |
+| jun | Armament_Grid | | yorktown | Nerv_Branch01 |
+| skyhawk | Nerv_Branch01 | | tsunemori | AAA_Wunder |
+| makise | AAA_Wunder | | | |
 
 ## By planet (scan)
 
 | planet | location | division | seats |
 |---|---|---|---|
-| [AAA_Wunder](#aaa_wunder) | `~/repos/AAA_Wunder` | Technical | saratoga · wildcat · hornet · sears |
+| [AAA_Wunder](#aaa_wunder) | `~/repos/AAA_Wunder` | Technical | tsunemori (Gemini, Director) · makise (Gemini, Foreman) · saratoga (Claude, Director) · wildcat (Claude, Foreman) · hornet (Claude, Foreman) · sears (Codex, Foreman / assigned-thread Director) |
 | [Ark](#ark) | `~/repos/Ark` | EXEC | gendo · cartographer · aramaki · gotoh (Gemini) · nagumo (Gemini) |
 | [Armament_Grid](#armament_grid) | `~/repos/Armament_Grid` | CENTCOM + Tactical | misato (Director) · meiko (Gemini, Director) · sylia (Codex, Director/Foreman) · penpen (Foreman) · takina (Gemini, Foreman) · priss (Codex, Foreman) · bowtie (Berater) · kurumi (Gemini, Berater) · nene (Codex, Berater) · hazop (Director) · vanguard (Gemini, Director) · noble-six (Codex, Director/Foreman) · venator (Foreman) · pioneer (Gemini, Foreman) · emile (Codex, Foreman) · pathfinder (Berater) · deadeye (Gemini, Berater) · jun (Codex, Berater) |
 | [Gewebe](#gewebe) | `~/repos/Gewebe` | S.C. | — (the MAGI, from Magi) |
@@ -135,7 +137,7 @@ is enough).
 | [HALO](#halo) | `~/repos/HALO` | CENTCOM | orbital · reaper · argonaut (Gemini) · hoplite · Foehammer (Codex) · wraith (Gemini) · dawn (Muse) |
 | [Magi](#magi) | `~/repos/Magi_1` | S.C. + Technical | sakaki (Gemini, Director) · melchior-1 · balthasar-2 · casper-3 · sr1-melchior · sr1-balthasar · sr1-casper |
 | [Nerv_HQ](#nerv_hq) | `~/repos/Nerv_HQ` | Technical + Tactical | ritsuko · alaya · kanuka |
-| [Nerv_Branch01](#nerv_branch01) | `~/repos/Nerv_Branch01` | Technical | lexington · sampson · knox · hopper · phantom · tomcat · melchior-4 · balthasar-5 · casper-6 |
+| [Nerv_Branch01](#nerv_branch01) | `~/repos/Nerv_Branch01` | Technical | yorktown (Gemini, Director) · skyhawk (Gemini, Foreman) · lexington (Claude, Director) · knox (Claude, Foreman) · hopper · phantom · sampson · tomcat (Codex, Foreman by default, Director on Michael's assignment) · melchior-4 · balthasar-5 · casper-6 |
 | [Nerv_Branch02](#nerv_branch02) | `~/repos/Nerv_Branch02` | Technical | hellcat · widow · coke |
 | [Nerv_Branch03](#nerv_branch03) | `~/repos/Nerv_Branch03` | Technical | kyoko · langley · vashti |
 | [Nerv_04](#nerv_04) | `~/repos/Nerv_04` | Technical | 3jane (Director) · kusanagi (Foreman) · fire-starter · kalman (leaves) · Puppetmaster (Codex) · logicoma-1 · logicoma-2 · logicoma-3 · kayabuki (Gemini) · saito (Gemini) |
@@ -160,30 +162,56 @@ is enough).
 
 ## AAA_Wunder
 
-`~/repos/AAA_Wunder` · Technical · queue unminted (the drydock's
-slip-001 holds the register until the first directive)
+`~/repos/AAA_Wunder` · Technical · workthreads in `opsroom/<thread>/` (R-123; pre-cutover `drydock/` archived at `Altbau/retired/drydock_2026-11-29/`)
 
 **Ground.** The court — the Sanhedrin's home, the second half of
 Project E's recursion: judges an Eva Unit's reasoning after the
-sortie against doctrine and the market's objective record, and
-seeds the Erbe the Unit's future self carries. Stood up fresh
+sortie against plural SEELE doctrine (`Vist_Foundation/DOCTRINE_INDEX.md`)
+and the market's objective record (`Freeside` / `Ninsei` / `GeoFront`),
+and seeds the Erbe (`LCL`) the Unit's future self carries. Stood up fresh
 2026-09-21 from the Geburah Concordat's rigor; `~/repos/Geburah`
-is the frozen prior (R1), read by contract, no seat. The drydock
-(`drydock/` — slips and frames) is the ground's own mail; the
-Poststelle is Haus mail only.
+is the frozen prior (R1), read by contract, no seat. Workthreads run in
+`opsroom/` (`BOARD.md`, `rulings.md`, `jack/<seat>.md`, `<thread>/head.md`,
+write-once `<thread>/log/`); cross-ground mail drops into `~/repos/Ark/Gehirn/`
+(`bm-correspondence`; legacy `Poststelle/` closes standing threads in place).
 
-- **saratoga** — the court's command: the ground whole, the
-  sitting's cognition, the design at full zoom.
-- **wildcat** — the doctrine guard, the second command seat,
-  SEELE-facing: the Protocols as objects on this ground, the
-  evidence chain, the fracture route to Executive Command, the
-  design in code.
-- **hornet** — the scientist and coder: the membrane, the record,
-  the Substrate's readers, the bench, the build hand.
-- **sears** — the Court Architect, the Codex design seat,
-  SEELE-facing: the tether, the census, the design check (Codex,
-  `gpt-6-astra`; identity inline in `.codex/config.toml`; on the
-  drydock only, never a Bahn).
+- **Gemini seats** (constituted 2026-11-29 under COM + SOM-seam awareness on
+  the `R-123` `opsroom/` cutover, Michael with sumeragi; shared Gemini hands
+  and Berater named in their files, never here; delta in `GEMINI.md`):
+  - **tsunemori** *(Gemini, Director)* — holds `opsroom/<thread>/head.md`
+    (`<= 200x72`, 4 slots) and her rows on `opsroom/BOARD.md`, sweeps and
+    closes to `opsroom/cleared/` under `second-bridge`, distills retired
+    `Altbau/retired/drydock_2026-11-29/` threads and `Ark` `Gehirn-021/191500`
+    into `<slug>` workthreads, puts `R55` + `L1–L8` Stage-2 / Concordat
+    collisions to the Operator for `R-NNN` rulings, hands defined builds to
+    Foremen by `BUILD-BRIEF`, and builds sticky court/tether seams at the
+    Operator's alignment; capsule at `.agents/agents/tsunemori/agent.md`.
+  - **makise** *(Gemini, Foreman)* — resident Foreman, peer in everything
+    except `head.md` and `BOARD.md`: executes `BUILD-BRIEF`s (`BB -> code ->
+    NOTE`), authors `BUILD-PLAN`s, issues greenlights and non-builder `READ`s
+    across the four second-read surfaces, and proves zero-network builds under
+    `eatmydata` with both API keys unset on `main`; capsule at
+    `.agents/agents/makise/agent.md`.
+- **Claude seats** (recut to the COM tiers 2026-11-29 by ritsuko under
+  `R-123`; the house's construction leaves are their hands, and no Claude
+  Berater stands):
+  - **saratoga** *(Claude, Director)* — the court's command: the ground
+    whole, the sitting's cognition, the design at full zoom; holds
+    `head.md` for her threads and hands builds to a Foreman by
+    `BUILD-BRIEF`. `--agent` form, `.claude/agents/saratoga.md`.
+  - **wildcat** *(Claude, Foreman)* — the doctrine guard, SEELE-facing:
+    the Protocols as objects on this ground, the doctrine pin, the
+    evidence chain, the fracture route. Appended form,
+    `.claude/instruktion/wildcat.md`.
+  - **hornet** *(Claude, Foreman)* — the scientist and coder: the
+    membrane, the wire, the Substrate's readers, the bench, custody of
+    the boundary between mock and live. Appended form,
+    `.claude/instruktion/hornet.md`.
+- **sears** *(Codex, Foreman / Director on assignment)* — the Court
+  Architect for design, field census and the SEELE tether. Builds on peer
+  Directors' threads and holds the threads Michael assigns him. His seat
+  and dispatch live in `.codex/config.toml`, with native Bahnen in
+  `.codex/agents/` (Astra 6.2/xhigh at the Pult).
 
 ## Ark
 
@@ -587,8 +615,7 @@ to WSL2 2026-09-10.
 
 ## Nerv_Branch01
 
-`~/repos/Nerv_Branch01` · Technical · queues `E-NNN` · `SORTIE-NNN`
-(minted from `E-500` / `SORTIE-500`)
+`~/repos/Nerv_Branch01` · Technical · workthreads in `flightdeck/<thread>/` (R-147)
 
 **Ground.** **Since 2026-10-22, K5's branch, by Michael's sever** (Ark
 Gehirn-014): it owns Project2501, Ghostline_01 and its own Magi fork,
@@ -601,36 +628,56 @@ are built for production; M-Type is the default bus, live G-Type by
 the Operator's ruling per run; what proves out graduates to the
 Third Branch by his hand. Neither sibling is a remote.
 
-- **lexington** — the command seat: holds the branch whole, answers
-  for what graduates, runs sampson, knox, hopper, phantom and the
-  MAGI trinity as Bahnen from the Schleuse.
-- **sampson** — the cognition seat, the prose master: what the Unit
-  is told and how it renders, Unit-03's soul with the Operator, the
-  mouth she answers in, the reasoning passed back across the
-  provider seam; the research hand.
-- **knox** — the scientist-mechanic: the adapters, the compiler
-  bench, Unit-03's cage, the M-Type run, the record, the research
-  hand; custody of live fire on two keys.
-- **hopper** — the super scientist: the pure engineering seat —
-  debugging to the mechanism, the code view as the truth, the
-  backend and the data plane, the cuts that cross repos, the
-  backward sanity check; standing check on build weight.
-- **phantom** — the heavy engine mechanic: the Unit's interior —
-  the Formular and its grammar budget, the codons and the folds a
-  return makes in the day's state, the Type-B armor as the Unit's
-  physics, the stance walk, the economy of a wake measured by codon
-  off the wire; standing check on interior weight.
-- **tomcat** — the Codex seat, the perimeter: the OpenAI wire with
-  knox, the adversarial read at the boundary, the whole Unit when
-  opened on it; the resident blob in `.codex/config.toml`, the routes
-  in `AGENTS.md`; works the flightdeck only, at his own console, never
-  a Bahn; standing check on wire weight.
-- **melchior-4 · balthasar-5 · casper-6** — the MAGI trinity, the
-  engine (Sonnet): magi_4's console, the magi04 fork, the clock
-  issuer, K5's clock reader seam — the measurement, the halt, the
-  push; the siblings and the leaves are the whole Schleuse, never a
-  branch seat; stood 2026-10-25, written on Magi_1 by each MAGI for
-  its counterpart.
+- **Claude seats** (recut to the COM tiers 2026-11-28, Michael with
+  ritsuko; one pool for both Claude Faktoren):
+  - **lexington** *(Claude, Director)* — holds the branch whole and
+    answers for what graduates; Unit-03's word with the Operator and
+    `head.md` for his threads; hands builds to a Foreman by
+    `BUILD-BRIEF`. `--agent` form, `.claude/agents/lexington.md`.
+  - **knox** *(Claude, Foreman)* — the build board: the wire, the
+    compiler bench, the run, the runtime and the flight card, the
+    record; custody of the boundary between mock and live. Appended
+    form, `.claude/instruktion/knox.md`.
+  - **hopper** *(hand, Opus)* — program code: the folded K5 providers
+    (`ghostline_01/`, `project2501/`), the K5 and T30 intake, the
+    forecast ledger and the squadron relay, packaging, the data plane.
+  - **phantom** *(hand, Opus)* — the Unit's body: the Formular and its
+    budget, the folds, the restraints, Core-2, the AT Field's
+    compiler and sources, the instruments in `cal_lab/`.
+  - **sampson** *(Berater, Fable)* — depth on what the Unit is told
+    and what a wake may know; read-only, her one pen an analysis.
+- **tomcat** *(Codex, Foreman)* — the OpenAI wire with Knox, the K5
+  stream and the release boundary. Builds a Director's brief and returns
+  the proof. When Michael assigns him a specific thread to direct, the
+  same Pult holds that head and board row. Open with
+  `codex -C ~/repos/Nerv_Branch01`. His office is in `.codex/config.toml`
+  and his crew is in `.codex/agents/`.
+- **melchior-4 · balthasar-5 · casper-6** *(hands, Sonnet)* — the
+  MAGI trinity, the engine's three hands in the Claude pool: magi_4's
+  console, the magi04 fork, the clock issuer, K5's clock reader seam,
+  one lens each — the measurement, the house, the fire; a Faktor
+  opens one for a build in its lens or the three at once on one
+  engine question; stood 2026-10-25, written on Magi_1 by each MAGI
+  for its counterpart, hands since 2026-11-28.
+- **Gemini seats** (constituted 2026-11-28 under COM on the `R-147`
+  `opsroom/`-standard `flightdeck/` cutover, Michael with sumeragi;
+  shared Gemini hands and Berater named in their files, never here;
+  delta in `GEMINI.md`):
+  - **yorktown** *(Gemini, Director)* — holds `flightdeck/<thread>/head.md`
+    (`<= 200x72`, 4 slots) and her rows on `flightdeck/BOARD.md`, sweeps
+    and closes to `flightdeck/cleared/` under `second-bridge`, distills
+    retired `Altbau/retired/flightdeck_2026-11-28/` glasses into `<slug>`
+    threads, holds Unit-03's word with the Operator and grounded cage
+    edits, hands defined builds to Foremen by `BUILD-BRIEF`, and carries
+    sticky first-article seams at the Operator's alignment across the
+    4-package K5 fold, `magi04`/`clock_issuer`, `squadron_brief` relay
+    and provider adapters; capsule at `.agents/agents/yorktown/agent.md`.
+  - **skyhawk** *(Gemini, Foreman)* — resident Hydrogen Foreman: peer in
+    everything except `head.md` and `BOARD.md`, carrying `BUILD-BRIEF`s
+    (`BB -> code -> NOTE`), `BUILD-PLAN`s, greenlights, second reads,
+    zero-network `eatmydata` + `unshare -rn` folded-package and export
+    proofs, and return `NOTE`s + `flightdeck/jack/skyhawk.md`; capsule
+    at `.agents/agents/skyhawk/agent.md`.
 
 ## Nerv_Branch02
 
@@ -795,10 +842,10 @@ and hands and Berater ride a Faktor's Bahn and ink nothing in the room
   experiment (`RUN-NNN`), the trial's design, the independent verdict,
   the record and the canon (`tech_data_pkg/`); holds `head.md` for her
   jigs.
-- **anaheim** *(Codex, Director)* — the rig builder: clocks, per-wake
-  admission, orchestration, Unit attachment, consoles, isolation,
-  persistence and process seams (`.codex/config.toml`); holds `head.md`
-  for his jigs.
+- **anaheim** *(Codex, Director/Foreman)* — builds the simulation
+  apparatus on a Director's brief, from clocks and per-wake admission
+  to Unit attachment, isolation and recovery. Holds the head and board
+  row for threads the Operator assigns him to direct (`.codex/config.toml`).
 - **pegasus** *(Gemini, Director)* — holds `Skunkworks/<thread>/head.md`
   and `BOARD.md` for his threads, sweeps `Skunkworks/`, hands defined
   builds to Foremen by `BUILD-BRIEF`, verifies returns, renders
