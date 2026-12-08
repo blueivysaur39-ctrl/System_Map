@@ -120,7 +120,12 @@ is enough).
 | noble-six | Armament_Grid | | emile | Armament_Grid |
 | jun | Armament_Grid | | yorktown | Nerv_Branch01 |
 | skyhawk | Nerv_Branch01 | | tsunemori | AAA_Wunder |
-| makise | AAA_Wunder | | | |
+| makise | AAA_Wunder | | aitchison | SEELE_05 |
+| newton | Mint | | boulton | Mint |
+| kaji | IPEA | | makinami | IPEA |
+| savage | SEELE_05 | | wyon | Mint |
+| definetti | SEELE_05 | | gresham | Mint |
+| rennie | Mint | | | |
 
 ## By planet (scan)
 
@@ -135,7 +140,9 @@ is enough).
 | [Ghostline_03](#ghostline_03) | `~/repos/Ghostline_03` | ? | prism (Gemini) · aldus (Codex) · telecine · strobe (Gemini) · caxton (Codex) · timecode |
 | [GTypeEquipment](#gtypeequipment) | `C:\GTypeEquipment` | Tactical | — |
 | [HALO](#halo) | `~/repos/HALO` | CENTCOM | orbital · reaper · argonaut (Gemini) · hoplite · Foehammer (Codex) · wraith (Gemini) · dawn (Muse) |
+| [IPEA](#ipea) | `~/repos/IPEA` | Technical + SEELE | kaji (Gemini, Custodian) |
 | [Magi](#magi) | `~/repos/Magi_1` | S.C. + Technical | sakaki (Gemini, Director) · melchior-1 · balthasar-2 · casper-3 · sr1-melchior · sr1-balthasar · sr1-casper |
+| [Mint](#mint) | `~/repos/Mint` | Science | newton (Gemini, Director) · boulton (Gemini, Foreman) · wyon (Codex, Director/Foreman) · gresham (Claude, Director) · rennie (Claude, Foreman) |
 | [Nerv_HQ](#nerv_hq) | `~/repos/Nerv_HQ` | Technical + Tactical | ritsuko · alaya · kanuka |
 | [Nerv_Branch01](#nerv_branch01) | `~/repos/Nerv_Branch01` | Technical | yorktown (Gemini, Director) · skyhawk (Gemini, Foreman) · lexington (Claude, Director) · knox (Claude, Foreman) · hopper · phantom · sampson · tomcat (Codex, Foreman by default, Director on Michael's assignment) · melchior-4 · balthasar-5 · casper-6 |
 | [Nerv_Branch02](#nerv_branch02) | `~/repos/Nerv_Branch02` | Technical | hellcat · widow · coke |
@@ -153,6 +160,7 @@ is enough).
 | [SEELE_02](#seele_02) | `~/repos/SEELE_02` | SEELE | sledge · cinder · anvil (Codex) · ingot · striker (Gemini) · hasbrouck (Gemini) |
 | [SEELE_03](#seele_03) | `~/repos/SEELE_03` | SEELE | klinker (Codex) · flatline · gosset · yule · golgotha · jaynes (Gemini) · didymus |
 | [SEELE_04](#seele_04) | `~/repos/SEELE_04` | SEELE | flask (Codex) · paracelsus (Gemini) |
+| [SEELE_05](#seele_05) | `~/repos/SEELE_05` | SEELE | aitchison (Gemini, Sovereign) · savage (Codex, Sovereign) · definetti (Claude, Sovereign) |
 | [Tiferet](#tiferet) | `~/repos/Tiferet` | Tragwerk | azael · baraqiel · kokabiel · penemue · sariel · shamsiel |
 | [Vesper](#vesper) | `~/repos/Vesper` | ? | vesper (Gemini) |
 | [Viper](#viper) | `~/repos/Viper` | ? | viper |
@@ -545,6 +553,29 @@ Antigravity delta; `.muse/` holds the Muse hook and seat.
 
 Each Faktor's hands and Berater are named in its own file, never here.
 
+## IPEA
+
+`~/repos/IPEA` · Technical + SEELE · International Project Evangelion Agency (`Gehirn-033`)
+
+**Ground.** Pure tracked Eva Unit firmware, `Cyberweave.md` control-map,
+`core.md`, design-time stitched `packet.md` (assembled from committed `Mint`
+and `SEELE_02..05` Chalk packet fragments), and `target.json` registry across
+`units/{lain_01,angie_01,unit_03,raptor_01}/` (and future `.02` /
+`sentinel_01..0N` slots) under `VATICAN_TREATY.md` (`r2`), `LAPLACE_CHARTER.md`
+(`r1` Art. 5), and `THE_CHARTER.md` (`r5` lines 1 & 5) — zero Python runtime
+machinery, zero wheels, zero consoles. Contributing seats across `SEELE_03..05`,
+`Mint`, `Vist_Foundation`, `Ark`, `Nerv_04`, and `Nerv_05` converge here by
+explicit-path commit.
+
+- **kaji** *(Gemini, Custodian)* — resident Gemini Custodian Faktor holding
+  `units/<unit_id>/{Cyberweave.md,core.md,packet.md,target.json}` custody and
+  enforcing `VATICAN_TREATY.md` qualitative prose, `R-088` Unit-blindness, and
+  `R-008` cognitive freedom; capsule at `.agents/agents/kaji/agent.md`, delta
+  in `GEMINI.md`. Dedicated Bahn inspector **makinami**
+  (`.agents/agents/makinami/agent.md`, `model: inherit`) verifies upstream
+  Chalk fragment SHA-256 pins, deterministic `R-088` / Art. 7 byte scans, and
+  4-way `IPEA <-> Nerv <-> Vist_Foundation <-> AAA_Wunder` manifest hashes.
+
 ## Magi
 
 `~/repos/Magi_1` (renamed from `Magi` 2026-10-13 15:46 MDT; import name `magi`; the one engine — THE_CHARTER r5 line 2; native Ubuntu 24.04, ext4) · S.C. + Technical
@@ -586,6 +617,47 @@ sub-routines; a sub-routine returns evidence or a patch under
 - **sr1-casper** — sub-routine, the seam trace (Sonnet): one crossing
   end to end — producer, every consumer, the clock each reads at —
   the break reproduced; a capture or a roll as the bounded unit.
+
+## Mint
+
+`~/repos/Mint` · Science · workthreads in `opsroom/<thread>/` (`Gehirn-031`)
+
+**Ground.** Universal origin-neutral `halo-deck` baseline Chalk producer
+(`MINT.base_tape`: 1 shared `SelectSession` per wake with 20-session
+matched-clock lookback, `[start, end)` grid-floored multi-grid CSV candles, live
+forming session/overnight `O/H/L`/`VWAP ±2σ`/`IB15·IB60`, exact `Decimal`
+`rvol·z·p·ANOMALY`, `·`-registers, `0` pipe tables, sealing `0o444` `chalk-1`
+`<sha256>.json` to `/home/bm/Ninsei/Mint/`), `CHALK_SPARK_HANDOFF` wake-clock
+`(E, T)` anchor, and terminal Unit-hull Obol stitcher (`MINT.stitch_obol`:
+`obol-1` `limbo/` + 2-file `custody/` carrying inline `R-080` `target_board_p0`
+into `/home/bm/GeoFront/mint/{limbo,custody}`), plus `< 0.5 s` offline
+`python -m mint.preview` -> `samples/` and `packets/MINT-base-tape-01.md` ->
+`~/repos/IPEA`.
+
+- **newton** *(Gemini, Director)* — resident Gemini Director holding
+  `opsroom/<thread>/head.md` and `opsroom/BOARD.md`, guarding `LAPLACE_CHARTER`
+  / `THE_CHARTER` / `VATICAN_TREATY` wire and causal fidelity,
+  `CHALK_SPARK_HANDOFF` anchor `(E, T)`, `< 0.5 s` `samples/` human-eye
+  sign-off, and `IPEA` packet delivery; capsule at
+  `.agents/agents/newton/agent.md`, delta in `GEMINI.md` (shared Gemini hands
+  and Berater named in his file).
+- **boulton** *(Gemini, Foreman)* — resident Gemini Foreman, peer in everything
+  except `head.md` and `BOARD.md`: drives `BB -> code -> NOTE` single-pass exact
+  `Decimal`/`Fraction` construction across `mint/`, `< 0.5 s` `samples/`, and
+  `box-cap` zero-network suites; capsule at `.agents/agents/boulton/agent.md`,
+  delta in `GEMINI.md`.
+- **wyon** *(Codex, Director/Foreman)* — builds the baseline tape and terminal
+  Obol on a peer Director's brief. Holds the head and board row on threads the
+  Operator assigns him. [Codex identity](../Mint/.codex/config.toml) · [Pickup](../Mint/AGENTS.md)
+- **gresham** *(Claude, Director)* — first call the Obol as its readers open
+  it: the page a Unit reads at a wake, the seams to the consumers' own readers,
+  and what a wake costs. Holds the heads and board rows of the threads assigned
+  to it and briefs a Foreman by default; seat file
+  `.claude/instruktion/gresham.md` (shared Claude hands and Berater named in
+  its file).
+- **rennie** *(Claude, Foreman)* — construction across the package and the
+  cost of the wake: takes a `BUILD-BRIEF` through the port, the proof and one
+  return `NOTE`; seat file `.claude/instruktion/rennie.md`.
 
 ## Nerv_HQ
 
@@ -1181,6 +1253,37 @@ Unit-facing `cores/angie_01/core.md` and `packets/`, and origin Court-facing
   Deep Epoch `(FOL, MAE, MFE)` Adjudication; capsule at
   `.agents/agents/paracelsus/agent.md`, delta in `GEMINI.md` (Bahnen named in
   his file).
+
+## SEELE_05
+
+`~/repos/SEELE_05` · SEELE · Origin `P` (cross-Colony probability science & co-located `signalnet_p1` `chalk-1` producer)
+
+**Ground.** Blue Meridian's dedicated Probability-Science, Compositional Simplex
+Geometry, Proper-Score Calibration, and Excursion-Survival origin — and the
+first hybrid `SOM × Laplace` ground (`LAPLACE_CHARTER.md` `r1`, `Gehirn-032`).
+Separates exploratory inquiry (`research/<CARD>/`, `scrolls/`, `analyses/`,
+`THEORY.md`, `Monolith_P<n>.md`, `PROTO-P<n>.md`, `history/`, `targets/`,
+Court-facing `lenses/LENS_P.md` using `PLE.R<n>` coordinates, and per-signalnet
+fragments in `packets/`; `cores/` omitted in favor of `~/repos/IPEA`) from its
+co-located production Chalk emitter (`opsroom/`, `signalnet_p1/` `bm.fangs`:
+`P1.prior_chalk` & `P1.midhour_chalk`, `< 0.5 s` `samples/` previews, `tests/`,
+sealing `0o444` `chalk-1` carriers to `/home/bm/Ninsei/SEELE_05/`). `CLAUDE.md`
+holds the ground law; `AGENTS.md` is the Codex guide; `GEMINI.md` is the
+Antigravity delta.
+
+- **aitchison** *(Gemini, Sovereign)* — resident Gemini Sovereign on `Origin P`
+  holding identical scientific pen over `SOM` probability-science canon and
+  directing co-located `opsroom/` + zero-float `signalnet_p1` Chalk builds;
+  capsule at `.agents/agents/aitchison/agent.md`, delta in `GEMINI.md` (Bahnen
+  named in his file).
+- **savage** *(Codex, Sovereign)* — shares the Origin P pen from proper-score
+  elicitation and excursion survival to the promoted P1 Chalk and its Court
+  calibration. [Codex identity](../SEELE_05/.codex/config.toml) · [Pickup](../SEELE_05/AGENTS.md)
+- **definetti** *(Claude, Sovereign)* — shares the Origin P pen with
+  `aitchison` and `savage`; first call coherence across events: the Dutch-book
+  and Fréchet tests on what one brief states, the projection back to a
+  coherent set, and the quadratic score. Seat file
+  `.claude/instruktion/definetti.md` (Bahnen named in his file).
 
 ## Tiferet
 
