@@ -125,7 +125,7 @@ is enough).
 | kaji | IPEA | | makinami | IPEA |
 | savage | SEELE_05 | | wyon | Mint |
 | definetti | SEELE_05 | | gresham | Mint |
-| rennie | Mint | | | |
+| rennie | Mint | | unicity | Nerv_05 |
 
 ## By planet (scan)
 
@@ -148,7 +148,7 @@ is enough).
 | [Nerv_Branch02](#nerv_branch02) | `~/repos/Nerv_Branch02` | Technical | hellcat · widow · coke |
 | [Nerv_Branch03](#nerv_branch03) | `~/repos/Nerv_Branch03` | Technical | kyoko · langley · vashti |
 | [Nerv_04](#nerv_04) | `~/repos/Nerv_04` | Technical | 3jane (Director) · kusanagi (Foreman) · fire-starter · kalman (leaves) · Puppetmaster (Codex) · logicoma-1 · logicoma-2 · logicoma-3 · kayabuki (Gemini) · saito (Gemini) |
-| [Nerv_05](#nerv_05) | `~/repos/Nerv_05` | Technical | lyapunov · motoko (Gemini) · kuze (Gemini) (the trade ground, severed 2026-11-02) |
+| [Nerv_05](#nerv_05) | `~/repos/Nerv_05` | Technical | unicity (Director) · lyapunov (Foreman) · motoko (Gemini) · kuze (Gemini) (the trade ground, severed 2026-11-02) |
 | [PatternRed](#patternred) | `~/repos/PatternRed` | Tactical | — |
 | [Pribnow_Box](#pribnow_box) | `~/repos/Pribnow_Box` | Sigma | alice · anaheim (Codex) · pegasus (Gemini) · mirai · mora (Gemini) |
 | [Project2502](#project2502) | `~/repos/Project2502` | Science | caliper · razor · icebreaker |
@@ -861,11 +861,16 @@ first trade Unit is `Angie.01` (`angie_01`, stamp `A01`, pending Grid
 registration and the receiver correction on Gehirn-005). Record:
 `work/2026-11-02_sever/record.md`.
 
+- **unicity** *(Claude, Director)* — first call the decision read from
+  Angie's side: what reached her and by which clock, the word she was
+  given, her reply, and each witness of what became of the order. Holds
+  the heads and board rows of assigned threads and briefs a Foreman by
+  default; seat file `.claude/instruktion/unicity.md`.
 - **lyapunov** *(Claude, Foreman)* — the build lane: a Director's
   `BUILD-BRIEF` carried to a built, proven, committed result at a named
-  grade of proof; the one Claude seat with a session here. Her file is
-  `.claude/instruktion/lyapunov.md`, appended to Claude Code's default
-  prompt; her hands and Berater live in `.claude/agents/`.
+  grade of proof. Her file is `.claude/instruktion/lyapunov.md`, appended
+  to Claude Code's default prompt; the Claude hands and Berater in
+  `.claude/agents/` serve both Claude Faktoren.
 - **Gemini seats** (constituted 2026-11-18 under COM, Michael with sumeragi;
   shared Gemini hands and Berater named in their files, never here; delta in
   `GEMINI.md`, room in `opsroom/`):
