@@ -49,7 +49,7 @@ is enough).
 | cartographer | Ark | | phantom | Nerv_Branch01 |
 | casper-3 | Magi | | reaper | HALO |
 | cinder | SEELE_02 | | ritsuko | Nerv_HQ |
-| coke | Nerv_Branch02 | | sampson | Nerv_Branch01 |
+| coke | Nerv_02 | | sampson | Nerv_Branch01 |
 | didymus | SEELE_03 | | saratoga | AAA_Wunder |
 | gendo | Ark | | sariel | Tiferet |
 | golgotha | SEELE_03 | | sears | AAA_Wunder |
@@ -72,8 +72,8 @@ is enough).
 | folio | Ghostline_02 | | concord | Ghostline_02 |
 | phosphor | Ghostline_02 | | | |
 | razor | Project2502 | | icebreaker | Project2502 |
-| hellcat | Nerv_Branch02 | | widow | Nerv_Branch02 |
-| manta | Nerv_Branch02 | | ingot | SEELE_02 |
+| hellcat | Nerv_02 | | widow | Nerv_02 |
+| manta | Nerv_02 | | ingot | SEELE_02 |
 | melchior-4 | Nerv_Branch01 | | balthasar-5 | Nerv_Branch01 |
 | casper-6 | Nerv_Branch01 | | | |
 | wintermute | Project2503 | | neuromancer | Project2503 |
@@ -131,6 +131,10 @@ is enough).
 | tobia | SNRI | | ohara | SEELE_06 |
 | cecily | SNRI | | kincade | SNRI |
 | rias | IPEA | | akeno | IPEA |
+| bronya | Bethany | | satsuki | Hakone |
+| uehara | Hakone | | tokisaki | Hakone |
+| dauntless | Nerv_02 | | lightning | Nerv_02 |
+| marin | Pribnow_Box | | shoukaku | Chronicle |
 
 ## By planet (scan)
 
@@ -139,23 +143,26 @@ is enough).
 | [AAA_Wunder](#aaa_wunder) | `~/repos/AAA_Wunder` | Technical | tsunemori (Gemini, Director) · makise (Gemini, Foreman) · saratoga (Claude, Director) · wildcat (Claude, Foreman) · hornet (Claude, Foreman) · sears (Codex, Foreman / assigned-thread Director) |
 | [Ark](#ark) | `~/repos/Ark` | EXEC | gendo · cartographer · aramaki · gotoh (Gemini) · nagumo (Gemini) |
 | [Armament_Grid](#armament_grid) | `~/repos/Armament_Grid` | CENTCOM + Tactical | misato (Director) · meiko (Gemini, Director) · sylia (Codex, Director/Foreman) · penpen (Foreman) · takina (Gemini, Foreman) · priss (Codex, Foreman) · bowtie (Berater) · kurumi (Gemini, Berater) · nene (Codex, Berater) · hazop (Director) · vanguard (Gemini, Director) · noble-six (Codex, Director/Foreman) · venator (Foreman) · pioneer (Gemini, Foreman) · emile (Codex, Foreman) · pathfinder (Berater) · deadeye (Gemini, Berater) · jun (Codex, Berater) |
+| [Bethany](#bethany) | `~/repos/Bethany` | ? | bronya (Chair) |
+| [Chronicle](#chronicle) | `~/repos/Chronicle` | CENTCOM + Science | shoukaku (Gemini, Director) |
 | [Gewebe](#gewebe) | `~/repos/Gewebe` | S.C. | — (the MAGI, from Magi) |
 | [Ghostline_01](#ghostline_01) | `~/repos/Ghostline_01` | ? | — (frozen; Branch-01's, read-only) |
 | [Ghostline_02](#ghostline_02) | `~/repos/Ghostline_02` | ? | bluebox · 0xWIRE (Codex) · crossbar (Gemini) · vblank · phosphor (Gemini) |
 | [Ghostline_03](#ghostline_03) | `~/repos/Ghostline_03` | ? | prism (Gemini) · aldus (Codex) · telecine · strobe (Gemini) · caxton (Codex) · timecode |
 | [GTypeEquipment](#gtypeequipment) | `C:\GTypeEquipment` | Tactical | — |
 | [HALO](#halo) | `~/repos/HALO` | CENTCOM | orbital · reaper · argonaut (Gemini) · hoplite · Foehammer (Codex) · wraith (Gemini) · dawn (Muse) |
+| [Hakone](#hakone) | `~/repos/Hakone` | Technical + SEELE | satsuki (Gemini, Director) · uehara (Gemini, Foreman) · tokisaki (Gemini, Chair/Sovereign) |
 | [IPEA](#ipea) | `~/repos/IPEA` | Technical + SEELE | rias (Gemini, Chief Architect) · kaji (Gemini, Custodian) |
 | [Magi](#magi) | `~/repos/Magi_1` | S.C. + Technical | sakaki (Gemini, Director) · melchior-1 · balthasar-2 · casper-3 · sr1-melchior · sr1-balthasar · sr1-casper |
 | [Mint](#mint) | `~/repos/Mint` | Science | newton (Gemini, Director) · boulton (Gemini, Foreman) · wyon (Codex, Director/Foreman) · gresham (Claude, Director) · rennie (Claude, Foreman) |
 | [Nerv_HQ](#nerv_hq) | `~/repos/Nerv_HQ` | Technical + Tactical | ritsuko · alaya · kanuka |
 | [Nerv_Branch01](#nerv_branch01) | `~/repos/Nerv_Branch01` | Technical | yorktown (Gemini, Director) · skyhawk (Gemini, Foreman) · lexington (Claude, Director) · knox (Claude, Foreman) · hopper · phantom · sampson · tomcat (Codex, Foreman by default, Director on Michael's assignment) · melchior-4 · balthasar-5 · casper-6 |
-| [Nerv_Branch02](#nerv_branch02) | `~/repos/Nerv_Branch02` | Technical | hellcat · widow · coke |
+| [Nerv_02](#nerv_02) | `~/repos/Nerv_02` | Technical | hellcat (Chair) · widow (Director) · dauntless (Director) · lightning (Director) · coke (Codex, resting) |
 | [Nerv_Branch03](#nerv_branch03) | `~/repos/Nerv_Branch03` | Technical | kyoko · langley · vashti |
 | [Nerv_04](#nerv_04) | `~/repos/Nerv_04` | Technical | 3jane (Director) · kusanagi (Foreman) · fire-starter · kalman (leaves) · logicoma-1 (Codex, Foreman) · logicoma-2 · logicoma-3 · kayabuki (Gemini) · saito (Gemini) |
 | [Nerv_05](#nerv_05) | `~/repos/Nerv_05` | Technical | unicity (Director) · lyapunov (Foreman) · Puppetmaster (Codex, Director) · motoko (Gemini, Director) · kuze (Gemini, Foreman) (the trade ground, severed 2026-11-02) |
 | [PatternRed](#patternred) | `~/repos/PatternRed` | Tactical | — |
-| [Pribnow_Box](#pribnow_box) | `~/repos/Pribnow_Box` | Sigma | alice · anaheim (Codex) · pegasus (Gemini) · mirai · mora (Gemini) |
+| [Pribnow_Box](#pribnow_box) | `~/repos/Pribnow_Box` | Sigma | alice · anaheim (Codex) · pegasus (Gemini) · mirai · mora (Gemini) · marin |
 | [Project2502](#project2502) | `~/repos/Project2502` | Science | caliper · razor · icebreaker |
 | [Project2503](#project2503) | `~/repos/Project2503` | Science | breeden (Gemini) · wintermute · turing · mnemonic · neuromancer · ashpool · maelcum · molly · kuang (Gemini) |
 | [Project2505](#project2505) | `~/repos/Project2505` | Science | metron · ergodic · darkfiber (Codex) · vernier · parseval · ligature · noether (Gemini) · venturi (Gemini) |
@@ -367,6 +374,58 @@ replicator hull is held unarmed.
   both divisions, with no lane: whichever seat the Operator is working
   with takes the change (2026-11-23).
 
+## Bethany
+
+`~/repos/Bethany` · ? · seats and offices in `SEATS.md`
+
+**Ground.** The Claude monorepo, stood up 2026-12-22 with Tabgha as its
+exemplar: one checkout, Claude Code for every resident and one adapter on the
+Anthropic SDK. It holds the probability economy as a loop: the market
+measured into coordinates, the probability of similar encounters priced from
+what the base remembers, a Unit that accepts, revises or abstains, and a
+settlement paid in bits. Law in `CLAUDE.md`. `illustrious/` is the name for
+its baseline stats and stitcher. No code yet.
+
+- **bronya** *(Claude, Chair)* — answers for the base as a whole: one
+  opportunity followed all the way round the loop, the seams between the
+  three directorates, `illustrious/` and the pace of the earned wire. Lays
+  out the tree and the room; seat file `.claude/instruktion/bronya.md`. The
+  Directors (futaba, hoshimi, makima) and the pool in `SEATS.md` are not
+  stood up yet.
+
+## Chronicle
+
+`~/repos/Chronicle` · CENTCOM + Science · workthreads in `opsroom/<thread>/` (`R-001`)
+
+**Ground.** The coupled events, macro, FOMC, corporate-disclosure, and news
+vertical (`chronicle`, declaring `bm.fangs`; `THE_CHARTER.md` lines 1 & 5,
+`Ark/Handoff/CHRONICLE.md`, `Gehirn-026`), operating with zero `halo` or
+`halo-deck` dependency. Custodies content-addressed raw source vintages,
+microsecond UTC `visible_by_utc` receipt ledgers, and singleton `.locks/` in
+`/home/bm/Chronicle_Store/` (`CHRONICLE_STORE_ID` `c919ea0f…`), reads
+`/home/bm/Freeside/HALO.expirations.{vintage_receipts,vintages}` directly via
+stdlib `json` + `sha256` (`receipted_utc <= T`), and seals write-once
+`<sha256>.json` Unit-facing carriers to `/home/bm/Ninsei/Chronicle/` (Stage 1A
+recreates the classic Obol `## The calendar` 1:1 on a single UTC clock across
+`[E, E+24h]` inclusive + `D..D+9` `US_NYSE` under two-clock `(state_at_e,
+visible_by_t <= T)` causality and 8 boundary controls for `Nerv_04` `lain_01`,
+`Bethany` `futaba`, and `Nerv_02` `Raptor.01`; Phase 2 evolves
+`/home/bm/Chronicle_Store/news/` into Blue Meridian's breaking-news outlet with
+longitudinal dated news-event threads and `3–4x/day` briefs). `/home/bm/GeoFront/Chronicle/`
+stays uncreated until Stage 1B Magi console arming.
+
+- **Gemini seats** (constituted 2026-12-30 in lightweight 3-seat/harness COM
+  form with zero Foreman middleman layer, Michael with sumeragi; bound Gemini
+  `hand` and `Berater` named in her file, never here; rules in `GEMINI.md`;
+  Claude and Codex peer teams open in Stage 2):
+  - **shoukaku** *(Gemini, Director)* — commands `~/repos/Chronicle` whole,
+    holds `opsroom/<thread>/head.md` (`<= 200x72`, 4 slots) and
+    `opsroom/BOARD.md` (`chronicle-stage1a`), sweeps and closes to
+    `opsroom/cleared/` under `second-bridge`, cuts keystone vertical modules or
+    dispatches her builder `hand` and causal-parity `Berater`, and guards
+    two-clock `(E, T)` fidelity, all 8 boundary controls, and off-wake `limbo/`
+    cost receipts; capsule at `.agents/agents/shoukaku/agent.md`.
+
 ## Gewebe
 
 `~/repos/Gewebe` · S.C.
@@ -559,6 +618,17 @@ Antigravity delta; `.muse/` holds the Muse hook and seat.
   identity at `.muse/dawn.md`, delivered by `.muse/hooks.json`.
 
 Each Faktor's hands and Berater are named in its own file, never here.
+
+## Hakone
+
+`~/repos/Hakone` · Technical + SEELE · `Project Have Blue` (`hakone` wheel, `--project hakone`) · workthreads in `Tiefhirn/Tiefhirn-NNN/` (`R-001`)
+
+**Ground.** Blue Meridian's first hybrid `COM + SOM` Gen-3 monorepo, orphan-seeded 2026-12-23 from `Nerv_05` cross-checked against `Nerv_Branch03` (severed remote, wheel-pinned offline from `~/wheelhouse`, `0` cross-repo editable links). Combines **`blackmoon/`** — the `SOM` broad-context market-physics derivation, `chalk -> obol` stitcher, and `$0` off-prompt `Plane A` Host Physics Coordinate pipeline (`THEORY.md`, `IN_FORCE.md`, `cards/NNN_<slug>/`, `sutra_NN/`, `gaius_<letter><n>/`, reviving `S2_Engine` + `Tiferet` over `halo-deck` under `E <= T <= C_accept` in `< 1–2 s`) — with the **`COM` Eva Unit cognitive & behavioural-physics engine** (`project_e/`, `sortie/`, `eva_cages/unit_02/`, `GROUND_ENV = "HAKONE_GROUND"`, `Side7` `driver: "sortie"`): reviving `Unit-02` on `Type-B Armor` v2 (`Alleles · Limiters · Tenets`, `E-081` zero-leaf enum scaling), three `<= 32`-leaf 3-provider gaits (`harmonic_study` `31L`, cached `< 18 s` `harmonic_react` `18L` with mandatory `evidence_stamp`, `harmonic_retro` `12L`), `destrudo` + `claims_destrudo` (`0` time decay), `internal_scars` `scar_damping`, dark `contamination` gauge, `$0`-tilt `By price:` host truth, and post-close `Plane A × Plane B` coordinate settlement (`engram/`). One room, `Tiefhirn/` (`BOARD.md`, `rulings.md`, per-Faktor `jack/<seat>.md` at jack-out only, `Tiefhirn-NNN/{head.md,log/}`, `cleared/`), plus root `analyses/`, worked by `first-bridge` and `second-bridge`. Stood up Gemini-first (`GEMINI.md` law; Claude and Codex peer slots open for Stage-2 layering).
+
+- **Gemini seats** (constituted 2026-12-23 under hybrid `COM + SOM`, Michael with sumeragi; COM and SOM Bahnen named in their calling Faktoren's files, never here):
+  - **satsuki** *(Gemini, Director)* — Base & Eva Engine Command: holds `Tiefhirn/Tiefhirn-NNN/head.md` (`<= 200x72`, 4 slots) and `Tiefhirn/BOARD.md` for engine and cross-wing threads, sweeps and closes under `second-bridge`, partners with `rias` (`~/repos/IPEA`) on `Unit-02` firmware, `Type-B Armor` v2, and 3-gait `harmonics.yaml`, briefs `uehara` by `BUILD-BRIEF`, joins `tokisaki` at the `blackmoon/IN_FORCE.md -> sortie/` wake border, and builds sticky first-article seams at the Operator's alignment; capsule at `.agents/agents/satsuki/agent.md`.
+  - **uehara** *(Gemini, Foreman)* — Engine, `Side7` bed, `PatternRed` seam & settlement Foreman, peer of `satsuki` in everything except `head.md` and `BOARD.md`: executes `BUILD-BRIEF`s (`BB -> code -> NOTE`), authors `BUILD-PLAN`s, signs greenlights, and proves zero-network `box-cap ... eatmydata` suites on `main`; capsule at `.agents/agents/uehara/agent.md`.
+  - **tokisaki** *(Gemini, Chair / Lead Sovereign)* — Data & Market-Physics Lead over `blackmoon/` (`THEORY.md`, `IN_FORCE.md`, `cards/`, `sutra_NN/`, `gaius_<letter><n>/`, `chalk -> obol` stitcher, and `wake_coordinates.json` `Plane A` sidecar): runs ungated `SOM` conviction-and-falsification inquiry and `< 1–2 s` `halo-deck` `S2` derivations, holds `blackmoon/` seam heads in `Tiefhirn/`, and coordinates with `cardeas` (`Vist_Foundation`) and `kaji`/`rias` (`IPEA`); capsule at `.agents/agents/tokisaki/agent.md`.
 
 ## IPEA
 
@@ -776,26 +846,28 @@ Third Branch by his hand. Neither sibling is a remote.
     proofs, and return `NOTE`s + `flightdeck/jack/skyhawk.md`; capsule
     at `.agents/agents/skyhawk/agent.md`.
 
-## Nerv_Branch02
+## Nerv_02
 
-`~/repos/Nerv_Branch02` · Technical
+`~/repos/Nerv_02` · Technical · seats and offices in `SEATS.md`
 
-**Ground.** Raptor.01's sovereign host: BR1's installed calculation,
-durable slot and delivery records, the wake to Vampire.01 at Branch01,
-and the separately accepted Sim101 execution lane. Current first-flight
-scope and pins live in `CONTINUITY.md` and Gehirn-005. The flightdeck is
-the shared surface between the Claude seats and the Codex seat.
+**Ground.** Nerv_Branch02 until 2026-12-24. Builds Maxwell, the code that
+watches every tick and fires, and Raptor, the unit that writes the order
+ahead for it (a TLO), with no model call between a condition and the order.
+Mandate in `MAXWELLS_DEMON.md`, work room in `Blitzhirn/`. The old host,
+`project_e/`, stands until it has flown RUN-018.
 
-- **hellcat** — the command seat: the host process and delivery integration.
-- **widow** — the second command seat: Raptor's card and order.
-- **coke** — the independent verifier, native Codex main seat on
-  `gpt-6-astra` at `xhigh`; challenges installed mechanics, provenance,
-  failure recovery and account isolation. Identity `.codex/config.toml`,
-  navigation `AGENTS.md`; opened by Michael in the Codex TUI.
-- **manta** — Coke's native technical investigator and second eyes,
-  `gpt-6.1-sol` at `max`, `.codex/agents/manta.toml`; bounded investigations,
-  reproductions, independent reads and allocated local work. Coke retains
-  integration and the done-call.
+- **hellcat** *(Claude, Chair)* — the mandate, the TLO, the replay and the
+  score, the seats; `.claude/agents/hellcat.md`.
+- **widow** *(Claude, Director)* — builds Maxwell: the tick reader and the
+  engine; `.claude/instruktion/widow.md`.
+- **dauntless** *(Claude, Director)* — leads the research: the turns, the
+  conditions and the math; `.claude/instruktion/dauntless.md`.
+- **lightning** *(Claude, Director)* — Raptor: what he reads, writes and
+  carries; `.claude/instruktion/lightning.md`.
+- **coke** *(Codex, Director)* — resting while the ground is Claude only;
+  `.codex/config.toml`. His investigator, **manta**, rests with him.
+
+The nine hands are named in the ground's `SEATS.md`.
 
 ## Nerv_Branch03
 
@@ -953,7 +1025,8 @@ and hands and Berater ride a Faktor's Bahn and ink nothing in the room
 - **alice** *(Claude, Director)* — the Proving Meister: the declared
   experiment (`RUN-NNN`), the trial's design, the independent verdict,
   the record and the canon (`tech_data_pkg/`); holds `head.md` for her
-  jigs.
+  jigs. Her file is `.claude/instruktion/alice.md`, appended to Claude
+  Code's default prompt.
 - **anaheim** *(Codex, Director/Foreman)* — builds the simulation
   apparatus on a Director's brief, from clocks and per-wake admission
   to Unit attachment, isolation and recovery. Holds the head and board
@@ -969,13 +1042,21 @@ and hands and Berater ride a Faktor's Bahn and ink nothing in the room
   the Directors in everything except `head.md`, carrying orders from
   brief to driven, proven, committed result. Her file is
   `.claude/instruktion/mirai.md`, appended to Claude Code's default
-  prompt; alice, the hands and the Berater live in `.claude/agents/`.
+  prompt; the hands and the Berater live in `.claude/agents/`.
 - **mora** *(Gemini, Foreman)* — resident Hydrogen Foreman: peer in
   everything except `head.md` and `BOARD.md`, carrying `BUILD-BRIEF`s
   (`BB -> code -> NOTE`), `BUILD-PLAN`s, greenlights, verification
   `NOTE`s, `type-cert` spec catch-up, and `eatmydata` + `unshare -rn`
   proofs; capsule at `.agents/agents/mora/agent.md`, delta in
   `GEMINI.md`.
+- **marin** *(Claude, clipboard specialist)* — flies the simulation days
+  the Ark assigns her and audits how the Units traded on any flown day:
+  each call against what the Unit was shown, each trade's excursion with
+  the alternatives measured on the ticks, and what the Units say they
+  lack; one page a run in `Testbed_80/Clipboard/`. A peer in the room
+  with no head and no board row; never grades a day she drove. Her file
+  is `.claude/agents/marin.md`, her own prompt, started with
+  `claude --agent marin`.
 
 Each Faktor's hands and Berater are named in its own file, never here.
 
@@ -1233,14 +1314,18 @@ locks schema bindings for `Ark`.
   role continues at `.codex/agents/ingot.toml`. Coke is Branch02's main
   verifier.
 - **striker** *(Gemini, Sovereign)* — resident Gemini Sovereign (she) beside
-  `hasbrouck`, `anvil`, and `sledge` on `<= 5`-scale deterministic institutional
-  triggers, conditional fill physics, fast-context triggerable `Raptor.01`
-  wakes, and Colony wake sentinels; capsule at `.agents/agents/striker/agent.md`,
-  delta in `GEMINI.md` (Bahnen named in her file).
+  `hasbrouck`, `anvil`, and `sledge` on `<= 5`-scale deterministic tick
+  conditions and conditional fill physics, partnering with `~/repos/Nerv_02`
+  (Chair `hellcat`) on pre-authored `Raptor.01` TLO context and `Maxwell` tick
+  conditions (`Radar_Spool`/`Radar_Repair` replay, `Blitzhirn/`, `analyses/`, &
+  `kinetics/`), plus `SEELE_02`'s own Colony wake sentinels; capsule at
+  `.agents/agents/striker/agent.md`, delta in `GEMINI.md` (Bahnen named in her
+  file).
 - **hasbrouck** *(Gemini, Sovereign)* — resident Gemini Sovereign (he) beside
   `striker`, `anvil`, and `sledge` on empirical market microstructure, trade-
-  quote price discovery, arrival-process triggers, fast-context `Raptor.01`
-  packets, and Colony wake sentinels; capsule at
+  quote price discovery, arrival-process conditions, pre-authored `Raptor.01`
+  TLO context and `Maxwell` tick conditions (`~/repos/Nerv_02`), and
+  `SEELE_02`'s own Colony wake sentinels; capsule at
   `.agents/agents/hasbrouck/agent.md`, delta in `GEMINI.md` (Bahnen named in his
   file).
 
